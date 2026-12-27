@@ -1,0 +1,4 @@
+run,fold,model,data,batch_size,lr,epochs,patience,epochs_run,loss_function,optimizer,val_loss,val_accuracy
+mobilenet_original_bs32_lr0.001_ep8_pat3,1,mobilenet,original,32,0.001,8,3,14,sparse_categorical_crossentropy,Adam,0.2944081723690033,0.891182005405426
+mobilenet_original_bs32_lr0.001_ep8_pat3,2,mobilenet,original,32,0.001,8,3,16,sparse_categorical_crossentropy,Adam,0.2568843960762024,0.9042253494262695
+mobilenet_original_bs32_lr0.001_ep8_pat3,3,mobilenet,original,32,0.001,8,3,14,sparse_categorical_crossentropy,Adam,0.3566567599773407,0.876995325088501

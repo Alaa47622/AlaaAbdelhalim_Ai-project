@@ -1,0 +1,3 @@
+,model,data,batch_size,lr,epochs,patience,mean_accuracy,std_accuracy,mean_loss
+before,mobilenet,original,32,0.001,8,3,0.860645055770874,0.0040499143512833045,0.3859684069951375
+after,mobilenet,original,32,0.001,8,3,0.8908008933067322,0.013619012122128998,0.3026497761408488
